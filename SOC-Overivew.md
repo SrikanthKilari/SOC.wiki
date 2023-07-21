@@ -3,9 +3,8 @@ Welcome to the SOC wiki!
 Security information and event management (SIEM)
 
 Benefits of SOC
-***
 
-* Monitoring and Detection of Threats
+Monitoring and Detection of Threats
 Effective incident response
 Improved detection and analysis
 Reduce recovery time
