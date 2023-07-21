@@ -10,7 +10,6 @@ Improved detection and analysis
 Reduce recovery time
 Improve strategic decisions
 
-***
 
 A set of technologies to detect cyber threats and security-related attacks
 
