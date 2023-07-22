@@ -12,8 +12,8 @@ Benefits of SOC
 
 A set of technologies to detect cyber threats and security-related attacks
 
-Data Security Manager (DSM)
-CRE- Custom Rule Engine
+1. Data Security Manager (DSM)
+1. CRE- Custom Rule Engine
 
 * Phishing- Steal sensitive information. like, usernames, passwords, credit cards and bank accounts. utilize or sell the data.
 * Spear Phishing - Targeting individual/companies level
