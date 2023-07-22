@@ -22,6 +22,8 @@ QRADAR ARCHITECTURE
 * CRE- Custom Rule Engine.
 * Ariel storage - It is a DB and events and failures data is stored. It is a flat file and pre-indexed properties db of QRADAR.
 
+***
+
 * Phishing- Steal sensitive information. like, usernames, passwords, credit cards and bank accounts. utilize or sell the data.
 * Spear Phishing - Targeting individual/companies level
 * Clone Phishing - Replicating original mail to duplicate and attaching doc/links.
@@ -29,6 +31,3 @@ QRADAR ARCHITECTURE
 
 ![image](https://github.com/SrikanthKilari/SOC/assets/45713731/8457a510-a702-4144-a0e4-f8cf958294ab)
 
-
-
-***
