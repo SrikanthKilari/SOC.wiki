@@ -15,10 +15,10 @@ A set of technologies to detect cyber threats and security-related attacks
 Data Security Manager (DSM)
 CRE- Custom Rule Engine
 
-Phishing- Steal sensitive information. like, usernames, passwords, credit cards and bank accounts. utilize or sell the data.
-Spear Phishing - Targeting individual/companies level
-Clone Phishing - Replicating original mail to duplicate and attaching doc/links.
-Whaling - Executives and high level managers. Asking to send money to my account.
+* Phishing- Steal sensitive information. like, usernames, passwords, credit cards and bank accounts. utilize or sell the data.
+* Spear Phishing - Targeting individual/companies level
+* Clone Phishing - Replicating original mail to duplicate and attaching doc/links.
+* Whaling - Executives and high level managers. Asking to send money to my account.
 
 ![image](https://github.com/SrikanthKilari/SOC/assets/45713731/8457a510-a702-4144-a0e4-f8cf958294ab)
 
