@@ -10,7 +10,7 @@
 * Anti Virus
 * Web application firewall- 
 * Network firewall 
-* IPS
+* IPS - Intrusion Prevention System
 * Ip address and subnets 
 * Proxy servers
 * Web servers IIS and Linux
